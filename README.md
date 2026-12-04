@@ -30,7 +30,7 @@ A procedural WebGL lily flower animation. Blue petals swaying in a simulated bre
 
 ## Why Blue?
 
-Changed from the original crimson/pink palette to shades of blue — deep blue, mid blue, pale cyan — because blue lilies don't exist in nature, making this bouquet impossible in the real world. A small magic for a digital gift.
+Because blue lilies commonly don't exist in nature, making this bouquet impossible in the real world. A small magic for a digital gift.
 
 ## License
 
