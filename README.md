@@ -2,13 +2,7 @@
 
 A procedural WebGL lily flower animation. Blue petals swaying in a simulated breeze, coded as a gift that never wilts.
 
-![Lily Bouquet](lily.html)
-
-## Live Demo
-
-Open [`lily.html`](lily.html) in any modern browser — no build step, no dependencies, just a single file.
-
-Or host it anywhere static (GitHub Pages, Netlify, Vercel) and share the link.
+<img width="2168" height="1402" alt="image" src="https://github.com/user-attachments/assets/0446bb7b-5d5f-4f2e-a911-1887098ff8af" />
 
 ## What's Inside
 
